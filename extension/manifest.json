@@ -1,0 +1,45 @@
+{
+  "manifest_version": 3,
+  "name": "Steamworks Auto Completer",
+  "description": "Fills your Steamworks store page from a project folder (Excel + assets), tracks the Steam checklist and pushes builds. Never publishes or submits for review.",
+  "version": "2.0.0",
+  "minimum_chrome_version": "120",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApOFsCgUG9/9eMFNG/ERienQlOIPbfe6MxCfzl6YBl1g1zGUjOFaZWNjquBPa7Io2PMfHGuqNnzTBUkNtvPDmkUxsnkQKi5Mmz/FVhuJVb+84JLSZJIBDtKfz4uN2hwEJKIj6YoQqaMa9U5C3ttvxWkcN04hIxjbUZ4ZCUgLZpyGHL4v6DwU63rcSVY7sBKb1sUDyBNsY6JK7iPA+g2GWUhLxOyz+F/t7NyB1NU02dpioJmnjgzU8u8455DCyRfMWv0YWq+t2ENyVyy2AhJp+G1sZzgqmvFfFlTQbeJn1Oe9Gr9RipS+ObFPKEebnEoGmGn/7scLi9BXytSFJ8CxmpQIDAQAB",
+  "action": {
+    "default_title": "Steamworks Auto Completer",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "permissions": [
+    "storage",
+    "scripting",
+    "tabs",
+    "notifications",
+    "nativeMessaging",
+    "downloads"
+  ],
+  "host_permissions": [
+    "https://partner.steamgames.com/*"
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "bridge.html",
+        "bridge.js",
+        "js/fs.js"
+      ],
+      "matches": [
+        "https://partner.steamgames.com/*"
+      ]
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

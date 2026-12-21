@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Steamworks Auto Completer</title>
+  <link rel="stylesheet" href="popup.css">
+  <style>
+    body { width: auto; min-height: 100vh; display: grid; place-items: center; }
+    .box { width: 340px; text-align: center; padding: 24px; }
+    .box img { width: 48px; height: 48px; border-radius: 10px; }
+    h1 { font-size: 15px; margin: 12px 0 6px; }
+    .msg { margin: 0; font-size: 12.5px; color: var(--sub); min-height: 36px; }
+    .msg.ok { color: var(--green-2); }
+    .msg.bad { color: var(--red); }
+    #go { width: 100%; margin-top: 14px; }
+    #extra { margin-top: 12px; min-height: 20px; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <img src="icons/icon128.png" alt="">
+    <h1 id="title">Steamworks Auto Completer</h1>
+    <p class="msg" id="text"></p>
+    <button class="start" id="go" hidden></button>
+    <div id="extra"></div>
+  </div>
+  <script type="module" src="window.js"></script>
+</body>
+</html>

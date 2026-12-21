@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Steamworks Auto Completer</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="icons/icon48.png" alt="" class="logo">
+    <div class="id">
+      <div class="name" id="name">Steamworks Auto Completer</div>
+      <div class="meta" id="meta">Not on a Steamworks app</div>
+    </div>
+  </header>
+
+  <section id="offApp" hidden>
+    <a class="open" href="https://partner.steamgames.com/apps/" target="_blank" rel="noopener">Open Steamworks <svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+  </section>
+
+  <div id="appOnly" hidden>
+    <section>
+      <div class="row">
+        <span class="title">Steam checklist</span>
+        <span class="num" id="clNum">–</span>
+        <button class="icon" id="clRefresh" title="Refresh checklist" aria-label="Refresh checklist"><svg viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 5v6h-6"/></svg></button>
+      </div>
+      <div class="bar"><i id="clBar"></i></div>
+      <details id="clMore" hidden><summary id="clSum"></summary><ul id="clList"></ul></details>
+    </section>
+
+    <section>
+      <div class="row">
+        <span class="title">Folder</span>
+        <span class="num" id="fNum">–</span>
+        <button class="icon" id="fRefresh" title="Re-analyse folder" aria-label="Re-analyse folder"><svg viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 5v6h-6"/></svg></button>
+      </div>
+      <div class="folder-row">
+        <button class="folder" id="pick" title="Choose this game's folder">
+          <svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+          <span id="folder">Choose folder…</span>
+        </button>
+        <button class="small warn" id="grant" hidden>Allow access</button>
+      </div>
+      <details id="fMore" hidden><summary id="fSum"></summary><ul id="fList"></ul></details>
+    </section>
+
+    <section>
+      <label class="row toggle">
+        <span class="title plain">Push the build too</span>
+        <span class="switch"><input type="checkbox" id="push"><i></i></span>
+      </label>
+      <div class="row gap">
+        <button class="start" id="start"><svg viewBox="0 0 24 24"><path d="M7 5l12 7-12 7z"/></svg>Start</button>
+        <button class="stop" id="stop" title="Stop" aria-label="Stop" disabled><svg viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/></svg></button>
+      </div>
+      <div id="run" hidden>
+        <div class="row"><span class="step" id="step"></span><span class="num" id="stepNum"></span></div>
+        <div class="bar thin"><i id="runBar"></i></div>
+      </div>
+      <div class="alert" id="pushMsg" hidden></div>
+      <div class="hint" id="hint"></div>
+      <details id="logMore" hidden><summary>Activity</summary><pre id="log"></pre></details>
+    </section>
+
+    <section id="del" hidden>
+      <div class="hint">Resets texts, languages, system requirements, screenshots and trailers (drafts). Never the app, never publishes.</div>
+      <div class="row gap"><input id="delInput" placeholder="Type the App ID" autocomplete="off"><button class="small danger" id="delGo" disabled>Delete</button></div>
+    </section>
+  </div>
+
+  <footer>
+    <button class="link" id="template"><svg viewBox="0 0 24 24"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 19h14"/></svg>Template</button>
+    <span class="tpl-msg" id="tplMsg"></span>
+    <button class="link danger" id="delete" hidden>Delete all…</button>
+  </footer>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

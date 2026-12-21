@@ -1,0 +1,3 @@
+Put as many videos here as you want: Trailer_01_Gameplay.mp4, Trailer_02_Announcement.mp4, Trailer_03_Features.mp4, ...
+Each one gets a row in the "Trailers" sheet of the Excel (File, Name shown on Steam, Category, BeforeScreenshots, AllAges).
+Specs: 1920x1080, H.264 + AAC, 30 or 60 fps, 5000+ kbps, 48 kHz audio. See README.txt.

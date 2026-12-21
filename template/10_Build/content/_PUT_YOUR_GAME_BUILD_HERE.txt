@@ -1,0 +1,1 @@
+Copy your game build here (exe at the top level). Files starting with _ are never uploaded.

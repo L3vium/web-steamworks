@@ -1,0 +1,2 @@
+Add as many screenshots as you want: Screenshot_06_..., Screenshot_07_..., no limit. Number = order on the store.
+Delete each _TODO placeholder once its real screenshot exists. See README.txt.

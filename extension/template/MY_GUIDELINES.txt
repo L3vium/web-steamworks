@@ -1,0 +1,14 @@
+MY GUIDELINES
+=============
+Your own rules for the AI. README.txt tells the AI to read this file first, and these rules
+win over everything else (except Steam's own rules).
+
+Write one rule per line, for example:
+- Art style: <describe it>
+- Tone of the store texts: <describe it>
+- Always show <...> in the first screenshot
+- Never mention <...>
+- Colors / fonts / logo usage: <...>
+
+Your rules:
+-
